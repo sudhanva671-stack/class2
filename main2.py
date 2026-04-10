@@ -1,0 +1,5 @@
+print("hello world")
+print('\nwelcome to the my new home\n')
+print('i can code anything..','like 2 langauges')
+print('welocme','end=$')
+print('hello',end="@")
